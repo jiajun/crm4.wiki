@@ -1,7 +1,7 @@
 # CRM 4.0 交易模块设计文档
 
 ## 更新记录
-> * 2022-06-13: 添加 bcounter 柜台表, badvisor 营业员表相关信息，对request_id补充说明。
+> * 2022-06-13: 添加 bcounter 柜台表, badvisor 营业员表相关信息，对request_id补充说明，订单数据流图微调，文档格式微调。
 
 ## 数据结构
 
@@ -134,6 +134,7 @@ bpurchase.pur_amount = when lpk_return_flag=0 sum(lpk_amount) - when lpk_return_
 > * pur_receiver_phone
 > * pur_receiver_mobile
 > * pur_receiver_address
+
 从兼容性考虑，注意解密时如果解密失败则原值输出。
 
 (UnitTest Required)
@@ -251,17 +252,19 @@ try {   
 
 ## 数据流和模块
 
-![image](https://user-images.githubusercontent.com/610316/173242004-c85c5ba0-8385-4cd6-a147-32457675bae7.png)
+![image](https://user-images.githubusercontent.com/610316/173308042-88f4a053-1b34-4923-8a84-4886eff7d79b.png)
+
+
 
 
 ### 项目划分建议:
 
-> * [crm4app-business-purchase](https://gitlab.ap.acxiom.net/newcrm/crm4app-business-purchase)项目可分为如下子模块：
-    > business-openapi-purchase
-    > business-tmall-purchase
-> * [crm4app-purchase](https://gitlab.ap.acxiom.net/newcrm/crm4app-purchase)项目可分为如下子模块：
-    > purchase-server
-    > nonmember-purchase-server
+* [crm4app-business-purchase](https://gitlab.ap.acxiom.net/newcrm/crm4app-business-purchase)项目可分为如下子模块：
+  * business-openapi-purchase
+  * business-tmall-purchase
+* [crm4app-purchase](https://gitlab.ap.acxiom.net/newcrm/crm4app-purchase)项目可分为如下子模块：
+  * purchase-server
+  * nonmember-purchase-server
 
 ### OpenAPI 订单/退单接口（openapi-purchase)
 
