@@ -1,7 +1,7 @@
 # CRM 4.0 交易模块设计文档
 
 ## 更新记录
-> * 2022-06-13: 添加 bcounter 柜台表, badvisor 营业员表相关信息
+> * 2022-06-13: 添加 bcounter 柜台表, badvisor 营业员表相关信息，对request_id补充说明。
 
 ## 数据结构
 
@@ -275,7 +275,7 @@ try {   
     ```json
     {"request_id": "xxx","order": "Object of OrderCO"}
     ```
-    request_id由openapi-gateway网关带入HTTP header中，见[接口验签说明](https://ciedoc.acxiom.com.cn/%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97/%E6%8E%A5%E5%8F%A3%E9%AA%8C%E7%AD%BE%E8%AF%B4%E6%98%8E.html)
+    request_id由openapi-gateway网关带入HTTP header中，见[接口验签说明](https://ciedoc.acxiom.com.cn/%E6%8E%A5%E5%85%A5%E6%8C%87%E5%8D%97/%E6%8E%A5%E5%8F%A3%E9%AA%8C%E7%AD%BE%E8%AF%B4%E6%98%8E.html)。如果没有收到request_id, 不要抛出异常，可以自己创建一个，格式例如(前缀+[brandId]+[channelId]+unixtimstamp+6位随机数)，前缀格式，例如（正单: OAO，退单：OAR）。
 4. 捕获异常并使用ExceptionUtil打印堆栈错误到日志
 
 ### business-openapi-purchase
