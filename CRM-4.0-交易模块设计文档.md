@@ -12,6 +12,8 @@
 > * new_crm.bcustomer 全渠道客户表
 > * new_crm.bsocial 渠道客户表
 > * new_crm.rsocialchannel 渠道表
+> * new_crm.bcounter 柜台表
+> * new_crm.badvisor 销售员表
 > * crm4_nonmember.bpurchase_nonmember 不留资客户订单表
 > * crm4_nonmember.lpursku_nonmember 不留资客户订单明细表
 > * crm4_nonmember.bpromotion_nonmember 不留资客户订单优惠记录表
@@ -202,6 +204,18 @@ bpurchase.pur_amount = when lpk_return_flag=0 sum(lpk_amount) - when lpk_return_
 
 ### 订单优惠表介绍 
 `bpromotion`表记录每个订单的优惠信息，随着订单创建/更新时插入/更新订单优惠记录。
+
+(UnitTest Required)
+
+### 柜台表 bcounter
+
+`bcounter`表记录订单相关的柜台信息，如果是线下订单会有柜台编码，订单记录中携带的柜台编码需要转换为`bcounter.cnt_id`并正确插入`bcounter`表中。
+
+(UnitTest Required)
+
+### 营业员表 badvisor
+
+`badvisor`表记录订单相关的营业员信息，如果是线下订单会有营业员编码，订单记录中携带的营业员编码需要转换为`badvisor.adv_id`并正确插入`badvisor`表中。
 
 (UnitTest Required)
 
