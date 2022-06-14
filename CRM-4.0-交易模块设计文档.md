@@ -309,7 +309,7 @@ try {   
 
 处理业务流程时，需要调用到会员服务和忠诚度引擎：
 
-* [会员服务接口文档](http://ntgcrm4appqa01:8100/swagger-ui/index.html)
+* [会员服务接口文档](http://ntgcrm4appqa01:8100/swagger-ui/index.html?configUrl=/api/swagger-config)
 * [忠诚度引擎接口文档](http://ntgcrm4appqa01:8101/swagger-ui/index.html)
 
 
