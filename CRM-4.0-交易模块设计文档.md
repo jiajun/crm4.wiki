@@ -252,7 +252,7 @@ try {   
 (UnitTest Required)
 
 
-## 客户表的使用说明
+## 客户(bcustomer)/渠道客户(bsocial)表的使用说明
 
 | 对接平台 | 渠道唯一标识(openapi.customer_code/bsocial.scl_code) | 跨渠道平台唯一标识(openapi.channel_code/bsocial.scl_channel_code) |
 | --- | --- | --- |
