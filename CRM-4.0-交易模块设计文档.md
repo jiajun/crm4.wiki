@@ -2,6 +2,7 @@
 
 ## 更新记录
 > * 2022-06-13: 添加 bcounter 柜台表, badvisor 营业员表相关信息，对request_id补充说明，订单数据流图微调，文档格式微调。
+> * 2022-06-14: 更新 business-openapi-purchase 业务流程图，添加调用忠诚度引擎，及相关说明。
 
 ## 数据结构
 
@@ -284,10 +285,14 @@ try {   
 ### business-openapi-purchase
 
 业务流程图
-![image](https://user-images.githubusercontent.com/610316/173241982-5ab05073-171c-4d08-af28-f0aa5bf61d85.png)
+![image](https://user-images.githubusercontent.com/610316/173481227-6e41be50-86cc-4f33-afd7-5f416d0fdb66.png)
 
 
 
+处理业务流程时，需要调用到会员服务和忠诚度引擎：
+
+* [会员服务接口文档](http://ntgcrm4appqa01:8100/swagger-ui/index.html)
+* [忠诚度引擎接口文档](http://ntgcrm4appqa01:8101/swagger-ui/index.html)
 
 
 
