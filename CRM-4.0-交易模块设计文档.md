@@ -23,6 +23,9 @@
 > * `crm4_log.log_order` 正单日志表
 > * `crm4_log.log_refund` 退单日志表
 
+### 字段描述
+[数据库文档字段关系描述](https://gitlab.ap.acxiom.net/newcrm/crm4app/tree/master/database/dm)
+
 ### 订单表简介
 
 #### 订单表: bpurchase
