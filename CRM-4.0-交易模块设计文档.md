@@ -285,7 +285,8 @@ try {   
 ### business-openapi-purchase
 
 业务流程图
-![image](https://user-images.githubusercontent.com/610316/173481227-6e41be50-86cc-4f33-afd7-5f416d0fdb66.png)
+![image](https://user-images.githubusercontent.com/610316/173487174-8dd71cd5-0d1c-476d-b0aa-2ed1e058baa2.png)
+
 
 
 
