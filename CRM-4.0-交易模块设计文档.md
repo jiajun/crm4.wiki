@@ -24,7 +24,7 @@
 > * `crm4_log.log_refund` 退单日志表
 
 ### 字段描述
-[数据库文档字段关系描述](https://gitlab.ap.acxiom.net/newcrm/crm4app/tree/master/database/dm)
+[数据库文档字段关系描述](https://gitlab.ap.acxiom.net/newcrm/crm4app/tree/master/database/dm)，见日期最新的对应数据库的html文件
 
 ### 订单表简介
 
