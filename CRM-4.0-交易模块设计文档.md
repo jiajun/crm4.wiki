@@ -251,6 +251,20 @@ try {   
 ```
 (UnitTest Required)
 
+
+## 客户表的使用说明
+
+| 对接平台 | 渠道唯一标识(openapi.customer_code/bsocial.scl_code) | 跨渠道平台唯一标识(openapi.channel_code/bsocial.scl_channel_code) |
+| --- | --- | --- |
+| tmall | ouid | omid |
+| wechat | openid | unionid |
+| youzan | yz_open_id | / |
+| jd | jd_pin | / |
+| douyin | dy_open_id | / |
+| yintai | yt_open_id | / |
+| pos | mobile | / |
+| 线下导入 | mobile (没有手机号就是不留资数据)  | / |
+
 ## 数据流和模块
 
 ![image](https://user-images.githubusercontent.com/610316/173308042-88f4a053-1b34-4923-8a84-4886eff7d79b.png)
