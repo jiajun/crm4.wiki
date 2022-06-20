@@ -16,7 +16,12 @@
 ### 字段描述
 [数据库文档字段关系描述](https://gitlab.ap.acxiom.net/newcrm/crm4app/tree/master/database/dm)
 
+
 ### 事件表简介
+
+#### 事件类型表: event_type
+
+[https://gitlab.ap.acxiom.net/newcrm/crm4app/blob/master/database/init_data/event_type.xlsx](https://gitlab.ap.acxiom.net/newcrm/crm4app/blob/master/database/init_data/event_type.xlsx)
 
 #### 事件分组表: event_group
 事件分组表中的一条记录对应**互动营销**中的一个活动，一个事件分组可以关联多个事件规则(event_rule)
