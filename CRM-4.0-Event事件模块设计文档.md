@@ -110,11 +110,9 @@
 
 * [crm4app-event](https://gitlab.ap.acxiom.net/newcrm/crm4app-event)项目可分为如下子模块：
   * event-server 消息订阅服务
-  * points-event
-  * growth-event
-  * coupon-event
-  * sms-event
-  * wx-event
+  * loyalty-event（积分，成长值）
+  * coupon-event (券和券包）
+  * message-event（短信和模板消息）
 
 
 ### 消息订阅服务记录日志表(crm4_log.log_event)
