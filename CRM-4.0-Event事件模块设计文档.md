@@ -107,7 +107,8 @@
 
 
 #### 事件模块交互数据流示意图
-![image](https://user-images.githubusercontent.com/610316/174265446-f8f4c83e-d650-498b-bf13-30200362c961.png)
+![image](https://user-images.githubusercontent.com/610316/175460375-7ff7bb8c-f362-4806-aec1-8652e283c846.png)
+
 
 
 
