@@ -302,7 +302,9 @@ try {   
 ### business-openapi-purchase
 
 业务流程图
-![image](https://user-images.githubusercontent.com/610316/173487174-8dd71cd5-0d1c-476d-b0aa-2ed1e058baa2.png)
+![image](https://user-images.githubusercontent.com/610316/176591067-5b417783-fdca-4994-a083-b597436509f6.png)
+
+会员注册流程见：[CRM 4.0 会员查询流程图](https://github.com/jiajun/crm4/wiki/CRM-4.0-%E4%BC%9A%E5%91%98%E6%9F%A5%E8%AF%A2%E6%B5%81%E7%A8%8B%E5%9B%BE)
 
 
 
