@@ -7,18 +7,66 @@
 
 ## 数据结构介绍
 
-1. 客户和会员：客户(bcustomer)，会员(bmember)，渠道(bsocial)
-2. 开卡和入会：`bsocial.scl_binded_flag=1` 表示单渠道开卡，且全渠道入会(bmember有记录)；如果全渠道入会，那么必定至少有一个渠道开卡成功。
-3. 绑定：绑定是指为某个全渠道客户增加一条渠道记录了表示绑定
+1. 渠道/平台：渠道指店铺，如：欧莱雅天猫旗舰店；平台指：天猫/JD等
+2. 客户和会员：客户(bcustomer)，会员(bmember)，渠道(bsocial)
+3. 开卡和入会：`bsocial.scl_binded_flag=1` 表示单渠道开卡，且全渠道入会(bmember有记录)；如果全渠道入会，那么必定至少有一个渠道开卡成功。
+4. 绑定：绑定是指为某个全渠道客户增加一条渠道记录了表示绑定
 
-#### Customer (全渠道客户表）
+#### bcustomer (全渠道客户表）
+
+只记录全渠道客户信息+明文手机号
+- cst_id (全渠道客户ID)
+- cst_mobile (全渠道客户明文手机号）
+- cst_deleted_flag (是否逻辑删除，会员合并时会触发全渠道客户的逻辑删除）
 
 
 
+#### bmember (全渠道会员表）
 
+记录会员信息和入会时间，一个全渠道客户ID唯一对应一个会员ID
+
+- mbr_id (会员ID)
+- mbr_cst_id (全渠道客户ID）
+- mbr_ctt_start_date (入会时间）
+- mbr_deleted_flag (退会或会员合并时，触发会员的逻辑删除）
+
+积分/等级不存储在CRM，存储在Loyalty
+
+#### bsocial (渠道客户表）
+
+记录渠道客户信息+明文密文手机号+开卡信息
+- scl_id （渠道客户ID)
+- scl_cst_id (全渠道客户ID，会员合并时，更新为被合并客户的cst_id)
+- scl_code （渠道客户唯一标识，如: ouid）
+- scl_channel_code (跨渠道平台唯一标识，如: omid）
+- scl_bind_mobile (客户明文手机号）
+- scl_mix_bind_mobile (客户密文手机号）
+- scl_binded_flag (客户开卡标识，0：未开卡，1：开卡）
+- scl_binded_dt （客户最近开卡时间）
+
+#### 业务定义与OpenAPI，内部接口 和 数据表字段之间的映射关系
+
+| 业务定义 | OpenAPI接口字段 | 内部接口字段 | 数据表字段 |
+| --- | --- | --- | --- |
+| 品牌ID | brand_id | brd_id | bbrand.brd_id |
+| 渠道ID | channel_id | sch_id | bsocialchannel.sch_id |
+| 客户ID | omni_customer_id | cst_id | customer.cst_id |
+| 会员ID | member_id | mbr_id | bmember.mbr_id |
+| 渠道客户ID | customer_id | scl_id | bsocial.scl_id |
+| 渠道客户唯一标识 | customer_code | scl_code | bsocial.scl_code |
+| 跨渠道平台唯一标识 | platform_code | scl_channel_code | bsocial.scl_channel_code |
 
 
 ![image](https://user-images.githubusercontent.com/610316/176590889-144707b3-5bcf-4df7-b6c9-530d532522c9.png)
+
+
+## FAQ
+
+#### 1. 注册接口中的customer_code/scl_code(渠道客户唯一标识)和ouid是同一条数据吗？
+
+是的。对于天猫渠道，customer_code/scl_code传ouid值，ouid字段也传ouid值，两个字段都要传。同理，platform_code/scl_channel_code传omid值，omid字段也传omid值。
+
+
 
 
 
