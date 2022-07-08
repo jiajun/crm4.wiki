@@ -20,7 +20,6 @@
 - cst_deleted_flag (是否逻辑删除，会员合并时会触发全渠道客户的逻辑删除）
 
 
-
 #### bmember (全渠道会员表）
 
 记录会员信息和入会时间，一个全渠道客户ID唯一对应一个会员ID
@@ -44,6 +43,18 @@
 - scl_binded_flag (客户开卡标识，0：未开卡，1：开卡）
 - scl_binded_dt （客户最近开卡时间）
 
+#### rsocialchannel 渠道表（对应店铺）
+
+- sch_id （渠道ID）
+- sch_brd_id （品牌ID）
+- sch_chl_id （渠道分类ID，如：线上/线下，渠道分类(rchannel)支持多级结构，可根据品牌需求定义）
+- sch_code（渠道编码）
+- sch_name（渠道名称）
+- sch_platform_code（平台编码(小写): tmall, jd, douyin, wechat, vip, youzan）
+- sch_mixmobile_key（渠道密文手机号加密密钥）
+- sch_mixmobile_rule_class（渠道密文手机号加密规则类）
+
+
 #### 业务定义与OpenAPI，内部接口 和 数据表字段之间的映射关系
 
 | 业务定义 | OpenAPI接口字段 | 内部接口字段 | 数据表字段 |
@@ -62,11 +73,19 @@
 ![image](https://user-images.githubusercontent.com/610316/176590889-144707b3-5bcf-4df7-b6c9-530d532522c9.png)
 
 
+## 手机号碰撞策略
+
+- 明文手机号查询全渠道会员时，系统会遍历当前支持的平台，根据平台的加密规则将明文手机号加密为对应平台的密文手机号进行碰撞。同时，优先碰撞当前查询渠道的密文手机号，如果匹配到一个全渠道客户ID，就返回成功。
+
+
 ## FAQ
 
 #### 1. 注册接口中的customer_code/scl_code(渠道客户唯一标识)和ouid是同一条数据吗？
 
 是的。对于天猫渠道，customer_code/scl_code传ouid值，ouid字段也传ouid值，两个字段都要传。同理，platform_code/scl_channel_code传omid值，omid字段也传omid值。
+
+
+
 
 
 
