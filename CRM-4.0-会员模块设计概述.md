@@ -70,7 +70,7 @@
 
 ## 会员查询流程示意图
 
-![image](https://user-images.githubusercontent.com/610316/176590889-144707b3-5bcf-4df7-b6c9-530d532522c9.png)
+![image](https://user-images.githubusercontent.com/610316/177952880-d2955473-fe0d-4f99-8f60-2ab73d2b1bca.png)
 
 
 ## 手机号碰撞策略
