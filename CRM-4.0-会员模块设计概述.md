@@ -76,7 +76,8 @@
 
 ## 会员查询流程示意图
 
-![image](https://user-images.githubusercontent.com/610316/177952880-d2955473-fe0d-4f99-8f60-2ab73d2b1bca.png)
+![image](https://user-images.githubusercontent.com/610316/178129012-c7d61e5c-8c93-4c29-9c63-dbfeb673c483.png)
+
 
 
 ## 手机号碰撞策略
