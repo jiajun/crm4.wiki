@@ -66,8 +66,8 @@
 | 渠道客户ID | customer_id | scl_id | bsocial.scl_id |
 | 渠道客户唯一标识 | customer_code | scl_code | bsocial.scl_code |
 | 跨渠道平台唯一标识 | platform_code | scl_channel_code | bsocial.scl_channel_code |
-| 是否同意个人隐私条款 | consent_flag | contract_sign_flag | bsocial.scl_csl_flag |
-| 隐私条款版本号 | consent_version | contract_sign_version | bsocial.scl_key04 |
+| 是否同意个人隐私条款 | consent_flag | scl_consent_flag | bsocial.scl_csl_flag |
+| 隐私条款版本号 | consent_version | consent_version | bsocial.scl_key04 |
 | 保留字段01 | reserve_key_one | reserve_key_one | bsocial.scl_key05 |
 | 保留字段02 | reserve_key_two | reserve_key_two | bsocial.scl_key06 |
 | 保留字段03 | reserve_key_three | reserve_key_three | bsocial.scl_key07 |
