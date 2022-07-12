@@ -292,7 +292,7 @@ try {   
 #### 业务逻辑
 1. 启用输入输出日志切面工具LogUtil
 2. 校验require=true的必填字段
-3. 把数据发送到消息队列，topic: CRM4_OpenAPI_Order_Topic，数据格式：
+3. 把数据发送到消息队列，topic: crm4_openapi_order_topic，数据格式：
     ```json
     {"request_id": "xxx","order": "Object of OrderCO"}
     ```
