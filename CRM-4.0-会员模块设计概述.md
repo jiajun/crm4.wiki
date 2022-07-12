@@ -75,12 +75,12 @@
 | 保留字段05 | reserve_key_five | reserve_key_five | bsocial.scl_key09 |
 
 - 天猫平台
-渠道客户唯一标识(customer_code)：ouid
-跨渠道平台唯一标识(platform_code)：omid
+  - 渠道客户唯一标识(customer_code)：ouid
+  - 跨渠道平台唯一标识(platform_code)：omid
 
 - 微信平台
-渠道客户唯一标识(customer_code)：openid
-跨渠道平台唯一标识(platform_code)：unionid
+  - 渠道客户唯一标识(customer_code)：openid
+  - 跨渠道平台唯一标识(platform_code)：unionid
 
 
 ## 会员查询流程示意图
