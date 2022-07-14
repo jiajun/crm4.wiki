@@ -74,6 +74,19 @@
 | 保留字段04 | reserve_key_four | reserve_key_four | bsocial.scl_key08 |
 | 保留字段05 | reserve_key_five | reserve_key_five | bsocial.scl_key09 |
 
+## 客户(bcustomer)/渠道客户(bsocial)表的使用说明
+
+| 对接平台 | 渠道唯一标识(openapi.customer_code/bsocial.scl_code) | 跨渠道平台唯一标识(openapi.channel_code/bsocial.scl_channel_code) |
+| --- | --- | --- |
+| tmall | ouid | omid |
+| wechat | openid | unionid |
+| youzan | yz_open_id | / |
+| jd | jd_pin | / |
+| douyin | dy_open_id | / |
+| yintai | yt_open_id | / |
+| pos | mobile | / |
+| 线下导入 | mobile (没有手机号就是不留资数据)  | / |
+
 - 天猫平台
   - 渠道客户唯一标识(customer_code)：ouid
   - 跨渠道平台唯一标识(platform_code)：omid
@@ -81,6 +94,8 @@
 - 微信平台
   - 渠道客户唯一标识(customer_code)：openid
   - 跨渠道平台唯一标识(platform_code)：unionid
+
+
 
 
 ## 会员查询流程示意图
