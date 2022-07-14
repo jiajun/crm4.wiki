@@ -308,7 +308,7 @@ try {   
 ![1656562534972](https://user-images.githubusercontent.com/610316/176591524-1784f398-0d48-48f9-bf29-16c68ee95491.png)
 
 
-会员注册流程见：[CRM 4.0 会员查询流程图](https://github.com/jiajun/crm4/wiki/CRM-4.0-%E4%BC%9A%E5%91%98%E6%9F%A5%E8%AF%A2%E6%B5%81%E7%A8%8B%E5%9B%BE)
+会员注册流程见：[CRM 4.0 会员查询流程图](https://github.com/jiajun/crm4/wiki/CRM-4.0-%E4%BC%9A%E5%91%98%E6%A8%A1%E5%9D%97%E8%AE%BE%E8%AE%A1%E6%A6%82%E8%BF%B0)
 
 
 
