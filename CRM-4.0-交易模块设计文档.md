@@ -289,6 +289,8 @@ try {   
 #### 接口定义
 见 openapi-purchase 项目，[在线文档](https://ciedoc.acxiom.com.cn)由项目中的接口定义生成。
 
+- openapi-purchase 模块，OrderCO.orderDetails.refundStatus: 子订单退款状态: 0-没有退款, 1-退款，该字段允许在正单明细中包含部分退款的明细；在这种场景下，发生退款的商品会有两条明细，一条refundStatus==0，另一条refundStatus==1。
+
 #### 业务逻辑
 1. 启用输入输出日志切面工具LogUtil
 2. 校验require=true的必填字段
