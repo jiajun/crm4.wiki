@@ -85,9 +85,7 @@
 
 ## 会员查询流程示意图
 
-
-
-![image](https://user-images.githubusercontent.com/610316/178277343-7eb87f56-e970-4c69-94ee-bcecbd9e66da.png)
+![image](https://user-images.githubusercontent.com/610316/178974403-38046364-2a3b-4691-9c4d-bd2150718f32.png)
 
 
 
