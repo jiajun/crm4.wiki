@@ -100,7 +100,8 @@
 
 ## 会员查询流程示意图
 
-![image](https://user-images.githubusercontent.com/610316/178974403-38046364-2a3b-4691-9c4d-bd2150718f32.png)
+![image](https://user-images.githubusercontent.com/610316/180134497-4177e2ea-caf4-4e3e-ae38-31c0ae4217fd.png)
+
 
 
 
