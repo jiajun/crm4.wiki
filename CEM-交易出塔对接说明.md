@@ -40,6 +40,18 @@ CEM通过`outer_id`字段传入`ouid`，数据采用AES256加密（加密解密�
      2. 简版交易的order对象有is_idle(是否为闲鱼订单 1是0否)字段，奇门没有
 
 
+1. 首先，CEM调用阿里C版订单接口(taobao.trade.simple.get)获取订单数据：
+https://open.taobao.com/api.htm?docId=57630&docType=2&scopeId=23898
+
+2. CEM把订单数据推送给奇门（qimen.taobao.crm.trade.info.create）：
+https://open.taobao.com/api.htm?spm=a219a.7386797.0.0.149e669aJTi8OD&source=search&docId=61809&docType=2
+
+3. `business-tmall-purchase`把奇门订单/退单数据转换为`purchase-server`接口(http://ntgcrm4appqa01:8123/swagger-ui/index.html#/)的订单/退单数据
+
+CEM （安客诚的聚石塔服务 -> ali api 获取品牌订单数据）
+
+
+
 
 
 
