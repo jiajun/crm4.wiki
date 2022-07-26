@@ -31,7 +31,9 @@
 #### 订单表: bpurchase
 > * pur_id: 订单号
 > * pur_order_pay_dt: 付款时间
-> * pur_amount: 整单金额 （包含优惠的购买后总金额，正单正值，退单负值）
+> * pur_amount: 整单实付金额 （包含优惠的购买后总金额，正单正值，退单负值）
+> * pur_total_amount：整单应付金额 （正单正值，退单负值）
+> * pur_discount_amount：整单优惠金额 （正单正值，退单为空）
 
 #### 订单明细表: lpursku
 > * lpk_pur_id: 订单号
