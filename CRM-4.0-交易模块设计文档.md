@@ -272,8 +272,7 @@ try {   
 
 ## 数据流和模块
 
-![image](https://user-images.githubusercontent.com/610316/173308042-88f4a053-1b34-4923-8a84-4886eff7d79b.png)
-
+![image](https://user-images.githubusercontent.com/610316/180997739-f1f53b0b-f8d0-4537-b3a6-7d0710b20a54.png)
 
 
 
