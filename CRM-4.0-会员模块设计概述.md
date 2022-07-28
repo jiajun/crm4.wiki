@@ -64,7 +64,7 @@
 | 客户ID | omni_customer_id | cst_id | customer.cst_id |
 | 会员ID | member_id | mbr_id | bmember.mbr_id |
 | 渠道客户ID | customer_id | scl_id | bsocial.scl_id |
-| 渠道客户唯一标识 | customer_code | scl_code | bsocial.scl_code |
+| 渠道客户唯一标识 | customer_code/channel_code | scl_code | bsocial.scl_code |
 | 跨渠道平台唯一标识 | platform_code | scl_channel_code | bsocial.scl_channel_code |
 | 是否同意个人隐私条款 | consent_flag | scl_consent_flag | bsocial.scl_csl_flag |
 | 隐私条款版本号 | consent_version | consent_version | bsocial.scl_key04 |
